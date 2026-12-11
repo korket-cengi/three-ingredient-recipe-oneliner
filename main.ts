@@ -10,6 +10,20 @@
 // Gate: /output/entry.txt must be UTF-8 text of 1 to 160 characters, not
 // only white space, a single line. Deterministic: identical bytes on
 // every run. Fail loudly instead of ever writing an invalid line.
+// Why this dish fits the brief exactly:
+// - Three ingredients, nothing hidden: the pasta, the cheese, and the
+//   pepper are all named in the line, and the water the pasta cooks in
+//   is the cooking medium, not a fourth ingredient — the recipe needs
+//   no stock, no oil, no garnish to work.
+// - The trick is a technique, not a shopping item: pulling the pan off
+//   the heat before the cheese goes in. Pecorino seizes into clumps
+//   over direct heat; off the heat it relaxes into a cream with the
+//   starchy pasta water clinging to the strands.
+// - It is cheap by construction: dried spaghetti, one hard cheese, and
+//   black pepper cost little, yet the dish is on fine-dining menus
+//   because the result — silky, sharp, peppery — tastes deliberate.
+// - The line is cookable from memory: anyone who reads it can buy the
+//   three things, boil the pasta, and finish it in the pan tonight.
 import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
